@@ -59,7 +59,6 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/e00b82b4-9aff-400f-9c57-288254dc3cd2)
 
 ## Output:
-<img width="1920" height="1080" alt="Screenshot (30)" src="https://github.com/user-attachments/assets/fc889372-c0cc-451c-8917-a2b7e7520fd0" />
 
 ### Name: Srisubiksha S
 ### Register Number: 26008987
